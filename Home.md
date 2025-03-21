@@ -9,6 +9,8 @@ Features
 
 NOTE: to use OpenGL renderer on windows, libEGL.dll and libGLESv2.dll in obs-plugins must be deleted
 
+Build: download [libmdk](https://sourceforge.net/projects/mdk-sdk/files/nightly/) and extract here
+
 
 Screen Shots
 
